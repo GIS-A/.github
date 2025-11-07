@@ -7,7 +7,7 @@ Deze omgeving wordt gebruikt om **gezamenlijk ArchiMate- en andere architectuurm
 
 ## 👥 Architecten
 
-Aan de architectuur wordt gewerkt door architecten uit de volgende organisaties:
+Aan de architectuur wordt gewerkt door architecten uit de volgende programma's en organisaties:
 
 - [Cumuluz](https://www.cumuluz.org/)
 - [Implementatie Generieke Functies](https://www.datavoorgezondheid.nl/generieke-functies)  
